@@ -54,16 +54,16 @@
         "nixpkgs-darwin-x64": "nixpkgs-darwin-x64"
       },
       "locked": {
-        "lastModified": 1796937567,
-        "narHash": "sha256-gKpnoHJ4TDtOwjLmaLDsO06F68MnbbPQ3vbwvvHfZU4=",
-        "ref": "refs/tags/v1.9.1",
-        "rev": "85d8aa1104042064da11f68c1f77cbd931dbb769",
-        "revCount": 12047,
+        "lastModified": 1797026322,
+        "narHash": "sha256-NHSZSSuyzZY8KTKGfFpV8GhiUhddL8JD5xHmMqJxRGY=",
+        "ref": "refs/tags/v1.10.0",
+        "rev": "23b38e60d3506a7fefc2b31db65e680f4d7a8350",
+        "revCount": 12256,
         "type": "git",
         "url": "https://github.com/earendil-works/pi"
       },
       "original": {
-        "ref": "refs/tags/v1.9.1",
+        "ref": "refs/tags/v1.10.0",
         "type": "git",
         "url": "https://github.com/earendil-works/pi"
       }

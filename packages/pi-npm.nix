@@ -34,14 +34,14 @@
 # scripts/gen-npm-lock.py from the same release.
 
 let
-  version = "1.9.1";
+  version = "1.10.0";
 
   # 去掉可能的尾斜杠，否则会拼出 `//@earendil-works/...`
   reg = lib.removeSuffix "/" registry;
 
   src = fetchurl {
     url = "${reg}/@earendil-works/pi-coding-agent/-/pi-coding-agent-${version}.tgz";
-    hash = "sha256-NfjcybmzPN3jQR+izoBoqZFCF6NEWl+7M9gl5o5POqQ=";
+    hash = "sha256-qLbw4FqjDYagEVH66hpVcbiUeD+0wq78GBAFoRnyp/Q=";
   };
 
   # 依赖树来自 npm/package-lock.json，而那份 lock 里 122 条 "resolved" 全指向
